@@ -1,19 +1,12 @@
-&#x20;\<div align="center">
+<div align="center">
 
 # ⚡ Hey, I'm Gautam
 
 ### `Software Engineer • AI Builder • Professional Bug Creator`
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2500&pause=700&color=A78BFA&center=true&vCenter=true&width=850&lines=Building+AI-Powered+Products;Exploring+LLMs+%26+AI+Agents;Turning+Ideas+Into+Working+Software;Python+%E2%9C%95+AI+%E2%9C%95+Full+Stack;Build+%E2%86%92+Break+%E2%86%92+Fix+%E2%86%92+Repeat](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=23\&duration=2500\&pause=700\&color=A78BFA\&center=true\&vCenter=true\&width=850\&lines=Building+AI-Powered+Products;Exploring+LLMs+%26+AI+Agents;Turning+Ideas+Into+Working+Software;Python+%E2%9C%95+AI+%E2%9C%95+Full+Stack;Build+%E2%86%92+Break+%E2%86%92+Fix+%E2%86%92+Repeat)"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2500&pause=700&color=A78BFA&center=true&vCenter=true&width=850&lines=Building+AI-Powered+Products;Exploring+LLMs+%26+AI+Agents;Turning+Ideas+Into+Working+Software;Python+%E2%9C%95+AI+%E2%9C%95+Full+Stack;Build+%E2%86%92+Break+%E2%86%92+Fix+%E2%86%92+Repeat" />
 
-\<br/>
-
-
-
-\
-
-
-\</div>
+</div>
 
 ---
 
