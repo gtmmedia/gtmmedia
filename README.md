@@ -1,12 +1,14 @@
-<div align="center">
+&#x20;\<div align="center">
 
 # ⚡ Hey, I'm Gautam
 
 ### `Software Engineer • AI Builder • Professional Bug Creator`
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2500&pause=700&color=A78BFA&center=true&vCenter=true&width=850&lines=Building+AI-Powered+Products;Exploring+LLMs+%26+AI+Agents;Turning+Ideas+Into+Working+Software;Python+%E2%9C%95+AI+%E2%9C%95+Full+Stack;Build+%E2%86%92+Break+%E2%86%92+Fix+%E2%86%92+Repeat" />
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2500&pause=700&color=A78BFA&center=true&vCenter=true&width=850&lines=Building+AI-Powered+Products;Exploring+LLMs+%26+AI+Agents;Turning+Ideas+Into+Working+Software;Python+%E2%9C%95+AI+%E2%9C%95+Full+Stack;Build+%E2%86%92+Break+%E2%86%92+Fix+%E2%86%92+Repeat](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=23\&duration=2500\&pause=700\&color=A78BFA\&center=true\&vCenter=true\&width=850\&lines=Building+AI-Powered+Products;Exploring+LLMs+%26+AI+Agents;Turning+Ideas+Into+Working+Software;Python+%E2%9C%95+AI+%E2%9C%95+Full+Stack;Build+%E2%86%92+Break+%E2%86%92+Fix+%E2%86%92+Repeat)" />
 
-</div>
+\<br/>
+
+\</div>
 
 ---
 
@@ -35,19 +37,19 @@ gautam = {
 
 ### Languages
 
-\<img src="[https://skillicons.dev/icons?i=python,java,js,ts,sql](https://skillicons.dev/icons?i=python,java,js,ts,sql)"/>
+\<img src="[https://skillicons.dev/icons?i=python,java,js,ts,sql](https://skillicons.dev/icons?i=python,java,js,ts,sql)" />
 
 ### AI / ML
 
-\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)"/>
+\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)" />
 
 ### Frontend & Backend
 
-\<img src="[https://skillicons.dev/icons?i=react,nextjs,nodejs,express,html,css,tailwind](https://skillicons.dev/icons?i=react,nextjs,nodejs,express,html,css,tailwind)"/>
+\<img src="[https://skillicons.dev/icons?i=react,nextjs,nodejs,express,html,css,tailwind](https://skillicons.dev/icons?i=react,nextjs,nodejs,express,html,css,tailwind)" />
 
 ### Databases & DevOps
 
-\<img src="[https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,aws,git,github,linux](https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,aws,git,github,linux)"/>
+\<img src="[https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,aws,git,github,linux](https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,aws,git,github,linux)" />
 
 \</div>
 
@@ -87,13 +89,13 @@ gautam = {
 
 \<div align="center">
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=gtmmedia&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=EC4899](https://github-readme-stats.vercel.app/api?username=gtmmedia\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&icon_color=EC4899)"/>
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=gtmmedia&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=EC4899](https://github-readme-stats.vercel.app/api?username=gtmmedia\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&icon_color=EC4899)" />
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gtmmedia&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA](https://github-readme-stats.vercel.app/api/top-langs/?username=gtmmedia\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA)"/>
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gtmmedia&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA](https://github-readme-stats.vercel.app/api/top-langs/?username=gtmmedia\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA)" />
 
 \<br/>
 
-\<img height="170" src="[https://streak-stats.demolab.com?user=gtmmedia&theme=tokyonight&hide_border=true&background=0D1117&ring=EC4899&fire=A78BFA](https://streak-stats.demolab.com?user=gtmmedia\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=EC4899\&fire=A78BFA)"/>
+\<img height="170" src="[https://streak-stats.demolab.com?user=gtmmedia&theme=tokyonight&hide_border=true&background=0D1117&ring=EC4899&fire=A78BFA](https://streak-stats.demolab.com?user=gtmmedia\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=EC4899\&fire=A78BFA)" />
 
 \</div>
 
@@ -103,7 +105,7 @@ gautam = {
 
 \<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=gtmmedia&theme=tokyo-night&hide_border=true&area=true&color=A78BFA&line=EC4899&point=FFFFFF](https://github-readme-activity-graph.vercel.app/graph?username=gtmmedia\&theme=tokyo-night\&hide_border=true\&area=true\&color=A78BFA\&line=EC4899\&point=FFFFFF)"/>
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=gtmmedia&theme=tokyo-night&hide_border=true&area=true&color=A78BFA&line=EC4899&point=FFFFFF](https://github-readme-activity-graph.vercel.app/graph?username=gtmmedia\&theme=tokyo-night\&hide_border=true\&area=true\&color=A78BFA\&line=EC4899\&point=FFFFFF)" />
 
 \</div>
 
@@ -113,7 +115,11 @@ gautam = {
 
 \<div align="center">
 
-\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/gtmmedia/gtmmedia/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/gtmmedia/gtmmedia/output/github-contribution-grid-snake-dark.svg)">   \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/gtmmedia/gtmmedia/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/gtmmedia/gtmmedia/output/github-contribution-grid-snake.svg)">   \<img alt="GitHub Contribution Snake" src="[https://raw.githubusercontent.com/gtmmedia/gtmmedia/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/gtmmedia/gtmmedia/output/github-contribution-grid-snake.svg)"> \</picture>
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/gtmmedia/gtmmedia/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/gtmmedia/gtmmedia/output/github-contribution-grid-snake-dark.svg)">
+&#x20; \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/gtmmedia/gtmmedia/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/gtmmedia/gtmmedia/output/github-contribution-grid-snake.svg)">
+&#x20; \<img alt="GitHub Contribution Snake" src="[https://raw.githubusercontent.com/gtmmedia/gtmmedia/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/gtmmedia/gtmmedia/output/github-contribution-grid-snake.svg)">
+\</picture>
 
 \</div>
 
@@ -149,7 +155,9 @@ gautam = {
 
 \<div align="center">
 
-\<table> \<tr> \<td width="33%" align="center">
+\<table>
+\<tr>
+\<td width="33%" align="center">
 
 ### 🎸 Music & Art
 
@@ -186,7 +194,9 @@ Good conversations
 
 Collecting experiences
 
-\</td> \</tr> \</table>
+\</td>
+\</tr>
+\</table>
 
 \</div>
 
@@ -269,16 +279,16 @@ console.log("It works. Don't touch it.");
 # 🤝 Let's Connect
 
 \<a href="[https://github.com/gtmmedia](https://github.com/gtmmedia)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
 \</a>
 \<a href="[https://linkedin.com/in/YOUR_LINKEDIN](https://linkedin.com/in/YOUR_LINKEDIN)">
-\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
 \</a>
 
 \<br/>\<br/>
 
 ### *Less talking. More building. More living.* ⚡
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:EC4899,50:8B5CF6,100:0EA5E9&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:EC4899,50:8B5CF6,100:0EA5E9\&height=120\&section=footer)"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:EC4899,50:8B5CF6,100:0EA5E9&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:EC4899,50:8B5CF6,100:0EA5E9\&height=120\&section=footer)" />
 
 \</div>
